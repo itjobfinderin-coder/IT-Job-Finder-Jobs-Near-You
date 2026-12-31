@@ -1,4 +1,13 @@
+
 {
+  "name": "it-job-finder-jobs-near-you",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix frontend",
+    "dev": "npm run dev --prefix backend",
+    "start": "npm run build && npm run start --prefix backend"
+  },
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
@@ -8,6 +17,7 @@
     "mongoose": "^9.12.2"
   },
   "devDependencies": {
+    "concurrently": "^10.0.7",
     "nodemon": "^3.1.14"
   }
 }
