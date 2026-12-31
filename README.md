@@ -272,5 +272,3 @@ IT-Job-Finder/
 5.  Frontend-backend integration.
 6.  Functional, API, integration, security, and UI testing.
 7.  Deployment configuration and release.
-
-//muskan shamim//
